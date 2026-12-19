@@ -1,0 +1,6 @@
+{
+  "name": "SuperPrank 2010",
+  "description": "A harmless, low-budget 2010-era fake virus prank app simulator starting with a bouncing 3D app ad cube popup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
